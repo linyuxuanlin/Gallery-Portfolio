@@ -16,7 +16,7 @@ try {
 const data=JSON.parse(fs.readFileSync(path.join(root,'gallery-index.json'))); const categories=Object.keys(data.gallery);
 for(const viewport of [{width:390,height:844},{width:320,height:568},{width:844,height:390},{width:768,height:1024},{width:1440,height:900}]) {
  const ctx=await browser.newContext({viewport,isMobile:viewport.width<=844,hasTouch:viewport.width<=844});
- let originalRequests=0; await ctx.route('https://media.wiki-power.com/**',r=>{const isPreview=r.request().url().includes('/0_preview/');if(!isPreview)originalRequests++;return r.fulfill({contentType:isPreview?'image/webp':'image/jpeg',body:isPreview?preview:original});});
+ let originalRequests=0; await ctx.route('https://photo-gallery.wiki-power.com/public/photos/**',r=>r.fulfill({contentType:'image/webp',body:preview})); await ctx.route('https://media.wiki-power.com/**',r=>{const isPreview=r.request().url().includes('/0_preview/');if(!isPreview)originalRequests++;return r.fulfill({contentType:isPreview?'image/webp':'image/jpeg',body:isPreview?preview:original});});
  const page=await ctx.newPage();let errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(origin);await page.locator('.gallery img').first().waitFor();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'horizontal overflow');
@@ -99,6 +99,7 @@ await ctx.close();
 // Auto scrolling stops on touch, photo opening, category selection and the final image.
 const scrollCtx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});const scrollPage=await scrollCtx.newPage();
 await scrollCtx.route('https://media.wiki-power.com/**',r=>r.fulfill({contentType:'image/webp',body:preview}));
+await scrollCtx.route('https://photo-gallery.wiki-power.com/public/photos/**',r=>r.fulfill({contentType:'image/webp',body:preview}));
 await scrollPage.goto(origin+'/Shanghai');await scrollPage.locator('.gallery img').first().waitFor();
 await scrollPage.evaluate(()=>window.scrollTo(0,1000));await scrollPage.getByRole('button',{name:'开始自动滚动',exact:true}).click();
 assert.equal(await scrollPage.getByRole('button',{name:'停止自动滚动',exact:true}).getAttribute('aria-pressed'),'true');

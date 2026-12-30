@@ -1,5 +1,315 @@
 {
   "gallery": {
+    "America": {
+      "name": "America",
+      "images": [
+        {
+          "name": "DSC00059",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00059.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00059-edit-v1-960-d5d41982397d.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00076",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00076.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00076-edit-v1-960-1c956f5a7d7e.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00103",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00103.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00103-edit-v1-960-4a3f108ad507.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00109",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00109.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00109-edit-v1-960-181cdbb30398.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00158",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00158.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00158-edit-v1-960-f2fa5fbc016a.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC00290",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00290.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00290-edit-v1-960-bbd41ad91b8b.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00337",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00337.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00337-edit-v1-960-b97b2ed32e64.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00368",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00368.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00368-edit-v1-960-25f810514426.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00406",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC00406.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC00406-edit-v1-960-683459462817.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC06915",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC06915.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC06915-edit-v1-960-9e5c39e9d80d.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC06943",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC06943.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC06943-edit-v1-960-bc63937dc154.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07013",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07013.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07013-edit-v1-960-1767db98518d.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07130",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07130.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07130-edit-v1-960-feb509f33a5b.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07241",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07241.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07241-edit-v1-960-1ec6d64eb5d6.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07554",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07554.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07554-edit-v1-960-78411e14d977.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07680",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07680.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07680-edit-v1-960-4d5db23a71c7.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC07748",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07748.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07748-edit-v1-960-a35a8b45cb49.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07933",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07933.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07933-edit-v1-960-0216e570b7dd.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC07950",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC07950.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC07950-edit-v1-960-4af232d1a3c8.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08017",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08017.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08017-edit-v1-960-0bcb8450d5a0.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08060_1",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08060_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08060_1-edit-v1-960-6a7f4df654ec.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08079",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08079.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08079-edit-v1-960-cd769b9f190b.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08125",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08125.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08125-edit-v1-960-d2735e71b775.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08431",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08431.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08431-edit-v1-960-d52dd51e1270.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08732",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08732.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08732-edit-v1-960-5583f2747dff.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC08884",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08884.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08884-edit-v1-960-eaec5f21911e.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC08959",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC08959.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC08959-edit-v1-960-fac59164c3d3.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC09487",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09487.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09487-edit-v1-960-217ca23a573e.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09649",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09649.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09649-edit-v1-960-692c269471f1.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09669",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09669.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09669-edit-v1-960-ffb9a241fdd2.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC09682_1",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09682_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09682_1-edit-v1-960-65d02f8dadc7.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC09723",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09723.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09723-edit-v1-960-4aa382526ae4.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09849_1",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09849_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09849_1-edit-v1-960-1bf37ef6f0f9.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09860",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09860.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09860-edit-v1-960-daf685b813a5.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09866",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09866.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09866-edit-v1-960-0b9d7626a2e5.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09938",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09938.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09938-edit-v1-960-d9896e32a825.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09980",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09980.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09980-edit-v1-960-d452ff9802af.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC09986",
+          "category": "America",
+          "original": "https://media.wiki-power.com/gallery/America/DSC09986.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/America/DSC09986-edit-v1-960-8ed1a681d2d0.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "count": 38
+    },
     "Australia": {
       "name": "Australia",
       "images": [
@@ -286,6 +596,22 @@
           "category": "Bankok"
         },
         {
+          "name": "DSC03951",
+          "category": "Bankok",
+          "original": "https://media.wiki-power.com/gallery/Bankok/DSC03951.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Bankok/DSC03951-edit-v1-960-c54735a2cac6.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC03980",
+          "category": "Bankok",
+          "original": "https://media.wiki-power.com/gallery/Bankok/DSC03980.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Bankok/DSC03980-edit-v1-960-8b7d587fe516.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
           "name": "DSC03993",
           "original": "https://media.wiki-power.com/gallery/Bankok/DSC03993.JPG",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Bankok/DSC03993.webp",
@@ -368,9 +694,103 @@
           "original": "https://media.wiki-power.com/gallery/Bankok/IMG_20250130_205757.jpg",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Bankok/IMG_20250130_205757.webp",
           "category": "Bankok"
+        },
+        {
+          "name": "IMG_20250928_133404",
+          "category": "Bankok",
+          "original": "https://media.wiki-power.com/gallery/Bankok/IMG_20250928_133404.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Bankok/IMG_20250928_133404-edit-v1-960-fef67efc480b.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "IMG_20250928_135158",
+          "category": "Bankok",
+          "original": "https://media.wiki-power.com/gallery/Bankok/IMG_20250928_135158.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Bankok/IMG_20250928_135158-edit-v1-960-210ec544b734.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "IMG_20250929_182852",
+          "category": "Bankok",
+          "original": "https://media.wiki-power.com/gallery/Bankok/IMG_20250929_182852.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Bankok/IMG_20250929_182852-edit-v1-960-cddcb32f1f82.webp",
+          "width": 720,
+          "height": 960
         }
       ],
-      "count": 22
+      "count": 27
+    },
+    "Busan": {
+      "name": "Busan",
+      "images": [
+        {
+          "name": "DSC00878",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC00878.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC00878-edit-v1-960-0858e6147384.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC00919",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC00919.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC00919-edit-v1-960-662807392432.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC00983",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC00983.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC00983-edit-v1-960-8386c7fe9d67.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC01014_1",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC01014_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC01014_1-edit-v1-960-d1fad476aa1a.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC01298",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC01298.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC01298-edit-v1-960-d6f3351db234.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC01409_1",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC01409_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC01409_1-edit-v1-960-de37a9334a55.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC01414",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC01414.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC01414-edit-v1-960-51fc58994a97.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC01647",
+          "category": "Busan",
+          "original": "https://media.wiki-power.com/gallery/Busan/DSC01647.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Busan/DSC01647-edit-v1-960-2dfb45841927.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "count": 8
     },
     "Chaozhou": {
       "name": "Chaozhou",
@@ -401,6 +821,222 @@
         }
       ],
       "count": 4
+    },
+    "Chiangmai": {
+      "name": "Chiangmai",
+      "images": [
+        {
+          "name": "DSC05577",
+          "category": "Chiangmai",
+          "original": "https://media.wiki-power.com/gallery/Chiangmai/DSC05577.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Chiangmai/DSC05577-edit-v1-960-1687b32ca71d.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC05701",
+          "category": "Chiangmai",
+          "original": "https://media.wiki-power.com/gallery/Chiangmai/DSC05701.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Chiangmai/DSC05701-edit-v1-960-b41ce85f09e9.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "count": 2
+    },
+    "exhibition": {
+      "name": "exhibition",
+      "images": [
+        {
+          "name": "DSC01515",
+          "original": "https://media.wiki-power.com/gallery/exhibition/DSC01515.JPG",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC01515.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "DSC01567",
+          "original": "https://media.wiki-power.com/gallery/exhibition/DSC01567.JPG",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC01567.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "DSC09328",
+          "original": "https://media.wiki-power.com/gallery/exhibition/DSC09328.JPG",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC09328.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "DSC09475",
+          "original": "https://media.wiki-power.com/gallery/exhibition/DSC09475.JPG",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC09475.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250620_224504",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224504.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224504.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250620_224548",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224548.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224548.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250620_224709",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224709.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224709.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250620_224756",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224756.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224756.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250620_224824",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224824.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224824.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250620_224904",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224904.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224904.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_142729",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142729.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142729.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_142801",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142801.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142801.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_142834",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142834.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142834.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_142900",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142900.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142900.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_142955",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142955.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142955.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_143043",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_143043.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_143043.webp",
+          "category": "exhibition"
+        },
+        {
+          "name": "IMG_20250726_143354",
+          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_143354.jpg",
+          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_143354.webp",
+          "category": "exhibition"
+        }
+      ],
+      "count": 17
+    },
+    "Hanoi": {
+      "name": "Hanoi",
+      "images": [
+        {
+          "name": "DSC02631",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC02631.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC02631-edit-v1-960-7bd13db20a30.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC02672",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC02672.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC02672-edit-v1-960-9403e49e589b.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC02713",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC02713.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC02713-edit-v1-960-29c5c1ce28a8.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC02715",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC02715.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC02715-edit-v1-960-3f18eb543010.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC02748",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC02748.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC02748-edit-v1-960-b8a1f793e4a4.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC02946",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC02946.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC02946-edit-v1-960-d6510034e36d.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC03123",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC03123.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC03123-edit-v1-960-7e10d5557e83.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC03209",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC03209.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC03209-edit-v1-960-22b65944238e.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC03365",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC03365.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC03365-edit-v1-960-a24de3650d74.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC03414",
+          "category": "Hanoi",
+          "original": "https://media.wiki-power.com/gallery/Hanoi/DSC03414.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Hanoi/DSC03414-edit-v1-960-2a8928b403e7.webp",
+          "width": 960,
+          "height": 960
+        }
+      ],
+      "count": 10
     },
     "Hongkong": {
       "name": "Hongkong",
@@ -1032,6 +1668,178 @@
       ],
       "count": 5
     },
+    "Penang": {
+      "name": "Penang",
+      "images": [
+        {
+          "name": "DSC03883",
+          "category": "Penang",
+          "original": "https://media.wiki-power.com/gallery/Penang/DSC03883.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Penang/DSC03883-edit-v1-960-403d256663f6.webp",
+          "width": 960,
+          "height": 960
+        },
+        {
+          "name": "DSC04068",
+          "category": "Penang",
+          "original": "https://media.wiki-power.com/gallery/Penang/DSC04068.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Penang/DSC04068-edit-v1-960-228604c8d382.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC04105",
+          "category": "Penang",
+          "original": "https://media.wiki-power.com/gallery/Penang/DSC04105.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Penang/DSC04105-edit-v1-960-759385da407e.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC04225",
+          "category": "Penang",
+          "original": "https://media.wiki-power.com/gallery/Penang/DSC04225.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Penang/DSC04225-edit-v1-960-d287fa0a579e.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "count": 4
+    },
+    "Perth": {
+      "name": "Perth",
+      "images": [
+        {
+          "name": "DSC04881",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC04881.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC04881-edit-v1-960-0b964ff01ef8.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC05518",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC05518.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC05518-edit-v1-960-36af01c3aac7.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC05587",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC05587.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC05587-edit-v1-960-6568d3e797cf.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC05892",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC05892.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC05892-edit-v1-960-80102edf2a40.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC06290",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC06290.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC06290-edit-v1-960-1b47038eb143.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC06616",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC06616.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC06616-edit-v1-960-359aeaec59a2.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC06947_1",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/DSC06947_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/DSC06947_1-edit-v1-960-184535ba38f1.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "IMG_20250930_130738",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20250930_130738.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20250930_130738-edit-v1-960-d5fe83702f2c.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "IMG_20251001_215130",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251001_215130.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251001_215130-edit-v1-960-ad9f0f04065d.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "IMG_20251001_215956",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251001_215956.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251001_215956-edit-v1-960-be23b3abb62a.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "IMG_20251002_210747",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251002_210747.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251002_210747-edit-v1-960-cd339e81b232.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "IMG_20251003_093711",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251003_093711.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251003_093711-edit-v1-960-e513e216d64c.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "IMG_20251004_204546",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251004_204546.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251004_204546-edit-v1-960-a2730d572355.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "IMG_20251005_141505",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251005_141505.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251005_141505-edit-v1-960-e996ba40c262.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "IMG_20251006_122016",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251006_122016.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251006_122016-edit-v1-960-fe71669ee73d.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "IMG_20251007_160942",
+          "category": "Perth",
+          "original": "https://media.wiki-power.com/gallery/Perth/IMG_20251007_160942.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Perth/IMG_20251007_160942-edit-v1-960-44269faf09d5.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "count": 16
+    },
     "Shanghai": {
       "name": "Shanghai",
       "images": [
@@ -1046,6 +1854,22 @@
           "original": "https://media.wiki-power.com/gallery/Shanghai/2024-10-12_184831.JPG",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Shanghai/2024-10-12_184831.webp",
           "category": "Shanghai"
+        },
+        {
+          "name": "DSC00390",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC00390.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC00390-edit-v1-960-a9303e8c9ce9.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC00435_1",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC00435_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC00435_1-edit-v1-960-8dfb2c9c4fe0.webp",
+          "width": 960,
+          "height": 640
         },
         {
           "name": "DSC00678",
@@ -1078,6 +1902,22 @@
           "category": "Shanghai"
         },
         {
+          "name": "DSC02799",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC02799.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC02799-edit-v1-960-fddeb7a03193.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC02846",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC02846.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC02846-edit-v1-960-03c240d59e8f.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
           "name": "DSC04610",
           "original": "https://media.wiki-power.com/gallery/Shanghai/DSC04610.JPG",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Shanghai/DSC04610.webp",
@@ -1106,6 +1946,38 @@
           "original": "https://media.wiki-power.com/gallery/Shanghai/DSC04766.JPG",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Shanghai/DSC04766.webp",
           "category": "Shanghai"
+        },
+        {
+          "name": "DSC05442",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC05442.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC05442-edit-v1-960-ed21ee41845d.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC05450",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC05450.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC05450-edit-v1-960-4efaf0da621b.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC05467",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC05467.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC05467-edit-v1-960-695fd992903e.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC05502",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC05502.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC05502-edit-v1-960-75e377182477.webp",
+          "width": 640,
+          "height": 960
         },
         {
           "name": "DSC05660",
@@ -1162,6 +2034,14 @@
           "category": "Shanghai"
         },
         {
+          "name": "DSC08382",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC08382.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC08382-edit-v1-960-e64263c54eac.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
           "name": "DSC08500",
           "original": "https://media.wiki-power.com/gallery/Shanghai/DSC08500.JPG",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Shanghai/DSC08500.webp",
@@ -1184,6 +2064,14 @@
           "original": "https://media.wiki-power.com/gallery/Shanghai/DSC08660.JPG",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Shanghai/DSC08660.webp",
           "category": "Shanghai"
+        },
+        {
+          "name": "DSC08679_1",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/DSC08679_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/DSC08679_1-edit-v1-960-596095e5a83a.webp",
+          "width": 640,
+          "height": 960
         },
         {
           "name": "DSC08859_1",
@@ -1406,9 +2294,133 @@
           "original": "https://media.wiki-power.com/gallery/Shanghai/IMG_20250513_203427.jpg",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Shanghai/IMG_20250513_203427.webp",
           "category": "Shanghai"
+        },
+        {
+          "name": "IMG_20250823_112252",
+          "category": "Shanghai",
+          "original": "https://media.wiki-power.com/gallery/Shanghai/IMG_20250823_112252.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shanghai/IMG_20250823_112252-edit-v1-960-2a3188346b02.webp",
+          "width": 640,
+          "height": 960
         }
       ],
-      "count": 62
+      "count": 73
+    },
+    "Shantou": {
+      "name": "Shantou",
+      "images": [
+        {
+          "name": "DSC02252",
+          "category": "Shantou",
+          "original": "https://media.wiki-power.com/gallery/Shantou/DSC02252.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shantou/DSC02252-edit-v1-960-abc8fa4e3f46.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC02277",
+          "category": "Shantou",
+          "original": "https://media.wiki-power.com/gallery/Shantou/DSC02277.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shantou/DSC02277-edit-v1-960-4b0e02b04843.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC02286",
+          "category": "Shantou",
+          "original": "https://media.wiki-power.com/gallery/Shantou/DSC02286.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shantou/DSC02286-edit-v1-960-679c93e3007f.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC02291",
+          "category": "Shantou",
+          "original": "https://media.wiki-power.com/gallery/Shantou/DSC02291.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shantou/DSC02291-edit-v1-960-05ee20fb822c.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC02312",
+          "category": "Shantou",
+          "original": "https://media.wiki-power.com/gallery/Shantou/DSC02312.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shantou/DSC02312-edit-v1-960-907dfe3b9ffd.webp",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "name": "DSC02335_1",
+          "category": "Shantou",
+          "original": "https://media.wiki-power.com/gallery/Shantou/DSC02335_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shantou/DSC02335_1-edit-v1-960-1b2b0fcdbe21.webp",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "count": 6
+    },
+    "Shaoxing": {
+      "name": "Shaoxing",
+      "images": [
+        {
+          "name": "DSC04566",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC04566.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC04566-edit-v1-960-ececbe4eeb09.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC04684_1",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC04684_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC04684_1-edit-v1-960-4ed9000589a8.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC04872",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC04872.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC04872-edit-v1-960-bfd57c6e63a2.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC04899",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC04899.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC04899-edit-v1-960-d2432746acfe.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC04912",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC04912.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC04912-edit-v1-960-2c676c143a16.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC05082",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC05082.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC05082-edit-v1-960-ad95db5236d7.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC05085_1",
+          "category": "Shaoxing",
+          "original": "https://media.wiki-power.com/gallery/Shaoxing/DSC05085_1.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Shaoxing/DSC05085_1-edit-v1-960-fcbb57d82e4d.webp",
+          "width": 640,
+          "height": 960
+        }
+      ],
+      "count": 7
     },
     "Singapore": {
       "name": "Singapore",
@@ -1539,6 +2551,30 @@
     "Tokyo": {
       "name": "Tokyo",
       "images": [
+        {
+          "name": "DSC03600",
+          "category": "Tokyo",
+          "original": "https://media.wiki-power.com/gallery/Tokyo/DSC03600.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Tokyo/DSC03600-edit-v1-960-2586a42cf2eb.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
+          "name": "DSC03732",
+          "category": "Tokyo",
+          "original": "https://media.wiki-power.com/gallery/Tokyo/DSC03732.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Tokyo/DSC03732-edit-v1-960-707b7aa97e27.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "name": "DSC05212",
+          "category": "Tokyo",
+          "original": "https://media.wiki-power.com/gallery/Tokyo/DSC05212.JPG",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Tokyo/DSC05212-edit-v1-960-4a04e991c083.webp",
+          "width": 640,
+          "height": 960
+        },
         {
           "name": "DSC05776",
           "original": "https://media.wiki-power.com/gallery/Tokyo/DSC05776.JPG",
@@ -1732,13 +2768,21 @@
           "category": "Tokyo"
         },
         {
+          "name": "IMG_20250921_161748",
+          "category": "Tokyo",
+          "original": "https://media.wiki-power.com/gallery/Tokyo/IMG_20250921_161748.jpg",
+          "preview": "https://photo-gallery.wiki-power.com/public/photos/Tokyo/IMG_20250921_161748-edit-v1-960-d7a1aaca4444.webp",
+          "width": 960,
+          "height": 640
+        },
+        {
           "name": "mmexport1741521226122",
           "original": "https://media.wiki-power.com/gallery/Tokyo/mmexport1741521226122.jpg",
           "preview": "https://media.wiki-power.com/gallery/0_preview/Tokyo/mmexport1741521226122.webp",
           "category": "Tokyo"
         }
       ],
-      "count": 33
+      "count": 37
     },
     "Vietnam": {
       "name": "Vietnam",
@@ -1895,116 +2939,8 @@
         }
       ],
       "count": 7
-    },
-    "exhibition": {
-      "name": "exhibition",
-      "images": [
-        {
-          "name": "DSC01515",
-          "original": "https://media.wiki-power.com/gallery/exhibition/DSC01515.JPG",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC01515.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "DSC01567",
-          "original": "https://media.wiki-power.com/gallery/exhibition/DSC01567.JPG",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC01567.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "DSC09328",
-          "original": "https://media.wiki-power.com/gallery/exhibition/DSC09328.JPG",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC09328.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "DSC09475",
-          "original": "https://media.wiki-power.com/gallery/exhibition/DSC09475.JPG",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/DSC09475.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250620_224504",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224504.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224504.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250620_224548",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224548.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224548.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250620_224709",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224709.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224709.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250620_224756",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224756.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224756.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250620_224824",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224824.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224824.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250620_224904",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250620_224904.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250620_224904.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_142729",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142729.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142729.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_142801",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142801.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142801.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_142834",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142834.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142834.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_142900",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142900.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142900.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_142955",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_142955.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_142955.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_143043",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_143043.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_143043.webp",
-          "category": "exhibition"
-        },
-        {
-          "name": "IMG_20250726_143354",
-          "original": "https://media.wiki-power.com/gallery/exhibition/IMG_20250726_143354.jpg",
-          "preview": "https://media.wiki-power.com/gallery/0_preview/exhibition/IMG_20250726_143354.webp",
-          "category": "exhibition"
-        }
-      ],
-      "count": 17
     }
   },
-  "total_images": 318,
-  "generated_at": "2025-08-31T07:21:49.878Z"
+  "total_images": 429,
+  "generated_at": "2026-10-12T14:33:42.837Z"
 }
