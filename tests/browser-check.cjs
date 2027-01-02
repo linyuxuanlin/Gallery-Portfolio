@@ -3,6 +3,7 @@ const engines=require('playwright');
 const browserName=process.env.GALLERY_BROWSER || 'chromium';
 const engine=engines[browserName];
 if(!engine || !['chromium','webkit'].includes(browserName))throw new Error('Use GALLERY_BROWSER=chromium or webkit');
+if(process.platform==='darwin' && browserName==='webkit' && process.env.GALLERY_INTERACTIVE_WEBKIT!=='1')throw new Error('WebKit disabled in unattended macOS QA: run on a compatible test host or explicitly opt in from an interactive desktop.');
 const sharp=require('sharp');
 const root=path.resolve(__dirname,'..');
 (async()=>{
@@ -11,7 +12,7 @@ const original=await sharp({create:{width:2160,height:3240,channels:3,background
 const server=http.createServer((req,res)=>{let p=new URL(req.url,'http://localhost').pathname;let f=path.join(root,p);if(!path.extname(p))f=path.join(root,'index.html');if(!fs.existsSync(f)){res.writeHead(404);res.end();return;}res.setHeader('Content-Type', f.endsWith('.css')?'text/css':f.endsWith('.js')?'text/javascript':f.endsWith('.json')?'application/json':f.endsWith('.svg')?'image/svg+xml':'text/html');res.end(fs.readFileSync(f));});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin=`http://127.0.0.1:${server.address().port}`;
-const browser=await engine.launch(browserName==='chromium'?{executablePath:process.env.GALLERY_CHROMIUM_PATH || undefined,args:['--no-sandbox','--disable-dev-shm-usage'],headless:true}:{headless:true}).catch(error=>{server.close();throw error;});
+const browser=await engine.launch(browserName==='chromium'?{...(process.env.GALLERY_CHROMIUM_PATH?{executablePath:process.env.GALLERY_CHROMIUM_PATH}:process.platform==='darwin'?{channel:'chrome'}:{}),headless:true}:{headless:true}).catch(error=>{server.close();throw error;});
 try {
 const data=JSON.parse(fs.readFileSync(path.join(root,'gallery-index.json'))); const categories=Object.keys(data.gallery);
 for(const viewport of [{width:390,height:844},{width:320,height:568},{width:844,height:390},{width:768,height:1024},{width:1440,height:900}]) {
